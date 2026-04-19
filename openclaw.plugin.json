@@ -1,6 +1,6 @@
 {
   "id": "qr-nova",
-  "name": "QR Code Generator by QR Nova",
+  "name": "QR Code Generator",
   "description": "Generate static QR codes and dynamic QR Nova redirect codes from OpenClaw.",
   "version": "0.1.0",
   "contracts": {

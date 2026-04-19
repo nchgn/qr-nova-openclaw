@@ -1,4 +1,4 @@
-# QR Code Generator by QR Nova
+# QR Code Generator
 
 Create QR codes directly from OpenClaw.
 
@@ -90,7 +90,7 @@ Dynamic QR codes point to a QR Nova redirect URL. You can edit the destination l
 
 Use these fields on https://openclawdir.com/submit/plugin after publishing this package or pushing it to GitHub:
 
-- Title: QR Code Generator by QR Nova
+- Title: QR Code Generator
 - Category: Tools
 - Description: Generate static QR codes and dynamic QR Nova redirect codes from OpenClaw.
 - Install command: `openclaw plugins install qr-nova-openclaw`

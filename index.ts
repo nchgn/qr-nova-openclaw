@@ -70,7 +70,7 @@ async function renderSvg(url: string, fgColor?: string, bgColor?: string) {
 
 export default definePluginEntry({
   id: "qr-nova",
-  name: "QR Code Generator by QR Nova",
+  name: "QR Code Generator",
   description: "Generate static QR codes and dynamic QR Nova redirect codes.",
   register(api) {
     api.registerTool({
