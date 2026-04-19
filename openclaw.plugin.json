@@ -1,0 +1,38 @@
+{
+  "id": "qr-nova",
+  "name": "QR Code Generator by QR Nova",
+  "description": "Generate static QR codes and dynamic QR Nova redirect codes from OpenClaw.",
+  "version": "0.1.0",
+  "contracts": {
+    "tools": [
+      "qr_nova_generate_static_qr",
+      "qr_nova_create_dynamic_qr"
+    ]
+  },
+  "uiHints": {
+    "apiKey": {
+      "label": "QR Nova API key",
+      "help": "Create a key with qr:write scope in QR Nova.",
+      "placeholder": "qrn_...",
+      "sensitive": true
+    },
+    "baseUrl": {
+      "label": "QR Nova API base URL",
+      "placeholder": "https://qrcodenova.com/api/v1",
+      "advanced": true
+    }
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "apiKey": {
+        "type": "string"
+      },
+      "baseUrl": {
+        "type": "string",
+        "default": "https://qrcodenova.com/api/v1"
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "qr-nova-openclaw",
+  "version": "0.1.0",
+  "description": "QR code generator for OpenClaw, powered by QR Nova.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://qrcodenova.com/qr-code-generator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nchgn/qr-nova.git",
+    "directory": "plugins/qr-nova-openclaw"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "qr-code",
+    "qr-nova",
+    "dynamic-qr",
+    "qr-code-generator"
+  ],
+  "exports": "./index.ts",
+  "files": [
+    "index.ts",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.41",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.7"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.3.24-beta.2",
+      "minGatewayVersion": "2026.3.24-beta.2"
+    },
+    "build": {
+      "openclawVersion": "2026.3.24-beta.2",
+      "pluginSdkVersion": "2026.3.24-beta.2"
+    }
+  }
+}
