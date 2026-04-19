@@ -96,7 +96,7 @@ Use these fields on https://openclawdir.com/submit/plugin after publishing this 
 - Install command: `openclaw plugins install qr-nova-openclaw`
 - Configuration example: `{ plugins: { entries: { "qr-nova": { enabled: true, config: { apiKey: "qrn_your_key_here" } } } } }`
 - Homepage: `https://qrcodenova.com/qr-code-generator`
-- GitHub: `https://github.com/nchgn/qr-nova/tree/feat/openclaw-simple-plugin/plugins/qr-nova-openclaw`
+- GitHub: `https://github.com/nchgn/qr-nova-openclaw`
 - Tags: `openclaw`, `qr-code`, `qr-code-generator`, `dynamic-qr`, `marketing`, `tools`
 
 ## License
